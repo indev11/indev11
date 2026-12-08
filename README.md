@@ -1,38 +1,13 @@
-<div align="center">
+# Indradev
 
-```text
-╔════════════════════════════════════════════════════════════════════╗
-║                                                                    ║
-║   ██╗███╗   ██╗██████╗ ██████╗  █████╗ ██████╗ ███████╗██╗   ██╗   ║
-║   ██║████╗  ██║██╔══██╗██╔══██╗██╔══██╗██╔══██╗██╔════╝██║   ██║   ║
-║   ██║██╔██╗ ██║██║  ██║██████╔╝███████║██║  ██║█████╗  ██║   ██║   ║
-║   ██║██║╚██╗██║██║  ██║██╔══██╗██╔══██║██║  ██║██╔══╝  ╚██╗ ██╔╝   ║
-║   ██║██║ ╚████║██████╔╝██║  ██║██║  ██║██████╔╝███████╗ ╚████╔╝    ║
-║   ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝ ╚══════╝  ╚═══╝     ║
-║                                                                    ║
-║                         AI · DevOps · Apps                         ║
-║                                                                    ║
-╚════════════════════════════════════════════════════════════════════╝
-```
-
-<img width="640" src="./assets/typing-v2.svg" alt="Building apps and automating infrastructure; studying AI; learning in public." />
-
-</div>
-
-### About Me
-
-- 🎓 **MSc in Artificial Intelligence · University of Passau**
-- 🏫 **B.Tech · CUSAT**
-- 🔭 Focused on **DevOps, cloud and automation**: Docker, Kubernetes, Ansible, CI/CD, and **Linux** administration
-- 🛠️ Building apps on the side: **TypeScript, Svelte and Tauri**
-- 🎮 I host and mod **game servers**, and work through **DSA challenges** for fun
+MSc Artificial Intelligence student at the University of Passau, with a B.Tech from CUSAT. I work on DevOps, cloud and automation, and build apps with TypeScript, Svelte and Tauri.
 
 ### Projects
 
-- 🌍 **[LearnRealQuick](https://indev11.github.io/learnrealquick/)**: a free, private language course that runs offline as a web app and a Windows app. German A1 to C1 first.
-- 🎮 **[mine-ops](https://github.com/indev11/mine-ops)**: deploy and manage a Minecraft server with Ansible.
-- ☁️ **[gcp-project](https://github.com/indev11/gcp-project)**: a Flask app on GKE with Cloud Build CI/CD.
-- 🐍 **[python-for-devops](https://github.com/indev11/python-for-devops)**: learning Python from a DevOps engineer's point of view.
+- **[CouchPad](https://github.com/indev11/couchpad)**: use your phone as a trackpad, keyboard, media remote and macro pad for your PC over your own Wi-Fi. [Website](https://indev11.github.io/couchpad/)
+- **[mine-ops](https://github.com/indev11/mine-ops)**: Minecraft server deployment and management with Ansible.
+- **[gcp-project](https://github.com/indev11/gcp-project)**: Flask app on GKE with Cloud Build CI/CD.
+- **[python-for-devops](https://github.com/indev11/python-for-devops)**: Python from a DevOps engineer's point of view.
 
 ### Tech Stack
 
@@ -65,9 +40,4 @@
 <p align="center">
   <a href="mailto:indevin11@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/indradevs"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://discord.com/users/ghostye11"><img src="https://img.shields.io/badge/Discord-111111?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
 </p>
-
----
-
-Feedback, bug reports and collaboration ideas are welcome in the issues of the relevant repository.
