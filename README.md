@@ -19,7 +19,12 @@
 
 </div>
 
-MSc Artificial Intelligence student at the University of Passau, with a B.Tech from CUSAT. I work on DevOps, cloud and automation, and build apps with TypeScript, Svelte and Tauri.
+### About Me
+
+- 🎓 **MSc in Artificial Intelligence**, University of Passau
+- 🏫 **B.Tech**, CUSAT
+- 🔭 Focused on **DevOps, cloud and automation**: Docker, Kubernetes, Ansible, CI/CD and Linux administration
+- 🛠️ Building apps on the side with **TypeScript, Svelte and Tauri**
 
 ### Projects
 
