@@ -1,4 +1,23 @@
-# Indradev
+<div align="center">
+
+```text
+╔════════════════════════════════════════════════════════════════════╗
+║                                                                    ║
+║   ██╗███╗   ██╗██████╗ ██████╗  █████╗ ██████╗ ███████╗██╗   ██╗   ║
+║   ██║████╗  ██║██╔══██╗██╔══██╗██╔══██╗██╔══██╗██╔════╝██║   ██║   ║
+║   ██║██╔██╗ ██║██║  ██║██████╔╝███████║██║  ██║█████╗  ██║   ██║   ║
+║   ██║██║╚██╗██║██║  ██║██╔══██╗██╔══██║██║  ██║██╔══╝  ╚██╗ ██╔╝   ║
+║   ██║██║ ╚████║██████╔╝██║  ██║██║  ██║██████╔╝███████╗ ╚████╔╝    ║
+║   ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝ ╚══════╝  ╚═══╝     ║
+║                                                                    ║
+║                         AI · DevOps · Apps                         ║
+║                                                                    ║
+╚════════════════════════════════════════════════════════════════════╝
+```
+
+<img width="640" src="./assets/typing-v3.svg" alt="MSc Artificial Intelligence, University of Passau. DevOps and cloud: Docker, Kubernetes, Ansible. Apps with TypeScript, Svelte and Tauri. Latest project: CouchPad." />
+
+</div>
 
 MSc Artificial Intelligence student at the University of Passau, with a B.Tech from CUSAT. I work on DevOps, cloud and automation, and build apps with TypeScript, Svelte and Tauri.
 
