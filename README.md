@@ -15,7 +15,7 @@
 ╚════════════════════════════════════════════════════════════════════╝
 ```
 
-<img width="640" src="./assets/typing-v3.svg" alt="MSc Artificial Intelligence, University of Passau. DevOps and cloud: Docker, Kubernetes, Ansible. Apps with TypeScript, Svelte and Tauri. Latest project: CouchPad." />
+<img width="640" src="./assets/typing-v4.svg" alt="MSc Artificial Intelligence, University of Passau. DevOps and cloud: Docker, Kubernetes, Ansible. Apps with TypeScript, Svelte and Tauri. Latest projects: Achso, CouchPad." />
 
 </div>
 
@@ -28,6 +28,7 @@
 
 ### Projects
 
+- **[Achso](https://github.com/indev11/achso)**: free, private German learning app with an A1 to C1 course, reader and audio, plus live captions on Windows. [Website](https://indev11.github.io/achso/)
 - **[CouchPad](https://github.com/indev11/couchpad)**: use your phone as a trackpad, keyboard, media remote and macro pad for your PC over your own Wi-Fi. [Website](https://indev11.github.io/couchpad/)
 - **[mine-ops](https://github.com/indev11/mine-ops)**: Minecraft server deployment and management with Ansible.
 - **[gcp-project](https://github.com/indev11/gcp-project)**: Flask app on GKE with Cloud Build CI/CD.
